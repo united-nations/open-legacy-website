@@ -1,0 +1,130 @@
+[
+  {
+    "requestedPath": "/",
+    "sourceUrl": "https://open.un.org/",
+    "finalUrl": "https://open.un.org/",
+    "file": "original-pages/root.html",
+    "sha256": "09cb5fca75f7d8611a53bfefbbfa11e53d749c8eb313821318b9bd1ca81ca678",
+    "bytes": 39859
+  },
+  {
+    "requestedPath": "/un-systems-financials/expenditure",
+    "sourceUrl": "https://open.un.org/un-systems-financials/expenditure",
+    "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+    "file": "original-pages/un-systems-financials__expenditure.html",
+    "sha256": "10a304ff4115d0d5e8051fdef6134a8045bf8e478084970fae3e453b784da4fa",
+    "bytes": 2238132
+  },
+  {
+    "requestedPath": "/un-systems-financials/expenditure?tab=first",
+    "sourceUrl": "https://open.un.org/un-systems-financials/expenditure?tab=first",
+    "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+    "file": "original-pages/un-systems-financials__expenditure?tab=first.html",
+    "sha256": "10a304ff4115d0d5e8051fdef6134a8045bf8e478084970fae3e453b784da4fa",
+    "bytes": 2238132
+  },
+  {
+    "requestedPath": "/about-un-transparency-gateway",
+    "sourceUrl": "https://open.un.org/about-un-transparency-gateway",
+    "finalUrl": "https://open.un.org/about-un-transparency-gateway",
+    "file": "original-pages/about-un-transparency-gateway.html",
+    "sha256": "a51458780f29da28cf7d3c7ad33049589886c27715e8ac51f9b307df9d015cbd",
+    "bytes": 18863
+  },
+  {
+    "requestedPath": "/resources/un-system-financial-data-standards",
+    "sourceUrl": "https://open.un.org/resources/un-system-financial-data-standards",
+    "finalUrl": "https://open.un.org/resources/un-system-financial-data-standards",
+    "file": "original-pages/resources__un-system-financial-data-standards.html",
+    "sha256": "4440e970bef7db37b99e28696dacc711d703eafeefcc5a4817d4d1044a25654a",
+    "bytes": 18704
+  },
+  {
+    "requestedPath": "/un-secretariat-financials/expenses",
+    "sourceUrl": "https://open.un.org/un-secretariat-financials/expenses",
+    "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+    "file": "original-pages/un-secretariat-financials__expenses.html",
+    "sha256": "d520fa2a6c82736812467d4c28d0c99a8b322cb90b7fa14a38ea6c501fff4fd8",
+    "bytes": 785875
+  },
+  {
+    "requestedPath": "/un-systems-financials/expenses",
+    "sourceUrl": "https://open.un.org/un-systems-financials/expenses",
+    "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+    "file": "original-pages/un-systems-financials__expenses.html",
+    "sha256": "10a304ff4115d0d5e8051fdef6134a8045bf8e478084970fae3e453b784da4fa",
+    "bytes": 2238132
+  },
+  {
+    "requestedPath": "/resources/un-development-system-funding-compact",
+    "sourceUrl": "https://open.un.org/resources/un-development-system-funding-compact",
+    "finalUrl": "https://open.un.org/resources/un-development-system-funding-compact",
+    "file": "original-pages/resources__un-development-system-funding-compact.html",
+    "sha256": "de58d82b7c58c98a565ff373f89bf0f42c7440742ed2b1963a292e33ed039526",
+    "bytes": 18201
+  },
+  {
+    "requestedPath": "/un-systems-financials/expenditure?tab=second",
+    "sourceUrl": "https://open.un.org/un-systems-financials/expenditure?tab=second",
+    "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+    "file": "original-pages/un-systems-financials__expenditure?tab=second.html",
+    "sha256": "10a304ff4115d0d5e8051fdef6134a8045bf8e478084970fae3e453b784da4fa",
+    "bytes": 2238132
+  },
+  {
+    "requestedPath": "/un-secretariat-financials/expenditure",
+    "sourceUrl": "https://open.un.org/un-secretariat-financials/expenditure",
+    "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+    "file": "original-pages/un-secretariat-financials__expenditure.html",
+    "sha256": "d520fa2a6c82736812467d4c28d0c99a8b322cb90b7fa14a38ea6c501fff4fd8",
+    "bytes": 785875
+  },
+  {
+    "requestedPath": "/resources/un-development-system-financing-report",
+    "sourceUrl": "https://open.un.org/resources/un-development-system-financing-report",
+    "finalUrl": "https://open.un.org/resources/un-development-system-financing-report",
+    "file": "original-pages/resources__un-development-system-financing-report.html",
+    "sha256": "3066bb495070002266dd10599fb3443691e69561a912a99d6e26e3a870c1f62d",
+    "bytes": 17564
+  },
+  {
+    "requestedPath": "/un-secretariat-financials/expenditure?tab=second",
+    "sourceUrl": "https://open.un.org/un-secretariat-financials/expenditure?tab=second",
+    "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+    "file": "original-pages/un-secretariat-financials__expenditure?tab=second.html",
+    "sha256": "d520fa2a6c82736812467d4c28d0c99a8b322cb90b7fa14a38ea6c501fff4fd8",
+    "bytes": 785875
+  },
+  {
+    "requestedPath": "/un-systems-financials/revenue",
+    "sourceUrl": "https://open.un.org/un-systems-financials/revenue",
+    "finalUrl": "https://open.un.org/un-systems-financials/revenue",
+    "file": "original-pages/un-systems-financials__revenue.html",
+    "sha256": "8c1696cac9fb41f11b448b31bab59ab22abdc86d74f188c40388f17607d8249a",
+    "bytes": 7315290
+  },
+  {
+    "requestedPath": "/un-systems-financials/revenue?tab=second",
+    "sourceUrl": "https://open.un.org/un-systems-financials/revenue?tab=second",
+    "finalUrl": "https://open.un.org/un-systems-financials/revenue?tab=second",
+    "file": "original-pages/un-systems-financials__revenue?tab=second.html",
+    "sha256": "5290c477b6186d0a47cbe4de8b117cc15d8337450a29501d37bf72cabca647e5",
+    "bytes": 7315322
+  },
+  {
+    "requestedPath": "/un-secretariat-financials/expenditure?tab=first",
+    "sourceUrl": "https://open.un.org/un-secretariat-financials/expenditure?tab=first",
+    "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+    "file": "original-pages/un-secretariat-financials__expenditure?tab=first.html",
+    "sha256": "d520fa2a6c82736812467d4c28d0c99a8b322cb90b7fa14a38ea6c501fff4fd8",
+    "bytes": 785875
+  },
+  {
+    "requestedPath": "/un-systems-financials/revenue?tab=first",
+    "sourceUrl": "https://open.un.org/un-systems-financials/revenue?tab=first",
+    "finalUrl": "https://open.un.org/un-systems-financials/revenue?tab=first",
+    "file": "original-pages/un-systems-financials__revenue?tab=first.html",
+    "sha256": "e1b1d88374b70e36b7c689f3ab391bd489ec0715757344a5f72b4ff782abe21b",
+    "bytes": 7315321
+  }
+]

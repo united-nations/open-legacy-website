@@ -1,0 +1,7 @@
+{
+  "source": "capture/combined.har.gz",
+  "sourceSha256": "35a040c0f52193262b6dedea033117bde41859ac02866bf5d1fe6ea0f87509fa",
+  "archiveSha256": "40ac11ef098aadbe0013e00830def96591d1b1ea8f87ade4c00421fe7d2ccac2",
+  "uniqueSuccessfulBodiesVerified": 97,
+  "missing": []
+}

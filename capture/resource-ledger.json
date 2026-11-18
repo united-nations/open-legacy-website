@@ -1,0 +1,805 @@
+{
+  "canonicalPages": 8,
+  "responses": 114,
+  "uniqueUrls": 110,
+  "resources": [
+    {
+      "url": "https://unsdg.un.org/download/453/684",
+      "status": 403,
+      "mimeType": "text/html",
+      "bytes": 1484,
+      "sha256": "2a49d8cab8b0a1b2a614b163b624e142ea585f382e783da2f4df5f045d589030"
+    },
+    {
+      "url": "https://unsdg.un.org/sites/default/files/2024-06/Funding%20compact_English.pdf",
+      "status": 403,
+      "mimeType": "text/html",
+      "bytes": 1484,
+      "sha256": "919833ff3c5a8bdde9a31c47fcf2620ea6d76cfc9d03efc8448a4dc3fb0099a9"
+    },
+    {
+      "url": "https://ecosoc.un.org/sites/default/files/2024-04/Final-Global-Level-Monitoring-and-Reporting-Framework-for-Funding-Compact.pdf",
+      "status": 200,
+      "mimeType": "application/pdf",
+      "bytes": 279085,
+      "sha256": "0608ac0ae3c2e61a84c820cbb6083595e907625573eb79e782b5b7740f0826f5"
+    },
+    {
+      "url": "https://open.un.org/",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 39859,
+      "sha256": "09cb5fca75f7d8611a53bfefbbfa11e53d749c8eb313821318b9bd1ca81ca678"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_0uZsc1fdfUX0bjmp8sngP1Dew6COLmveKtC1gJJhTrQ.css?delta=0&language=en&theme=server_theme&include=eJxdjksSAiEQQy8EcqSpHiaDaANWBz94esthpZtUXt4mUYUcYRXCxdkLSEmgi80QNrvfRE9ykdccarMimt9whD1gSz-jIOytdi9PsJU_k7Stop59aK7p103wB3hqjtdvbjDHwY5yHPsAi2c_3Q",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 2310,
+      "sha256": "2b5ca78d87e06d2ddc2fe35e626a74b3a8bce8ac858a8af1466d5cd2da69df8c"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_SlcUj93dDBfX4dLxJPKFRfJ7h2IjoEP2eXg7oslICjA.css?delta=1&language=en&theme=server_theme&include=eJxdjksSAiEQQy8EcqSpHiaDaANWBz94esthpZtUXt4mUYUcYRXCxdkLSEmgi80QNrvfRE9ykdccarMimt9whD1gSz-jIOytdi9PsJU_k7Stop59aK7p103wB3hqjtdvbjDHwY5yHPsAi2c_3Q",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 13489,
+      "sha256": "2948dc3d45710bb9b0844ca4be994ebea5229702a13a2cd95da8dacfad747b14"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_iueqLHw5QkLK0SoAzjtlcs0PgKaP-yikwLlkNRB59ec.css?delta=3&language=en&theme=server_theme&include=eJxdjksSAiEQQy8EcqSpHiaDaANWBz94esthpZtUXt4mUYUcYRXCxdkLSEmgi80QNrvfRE9ykdccarMimt9whD1gSz-jIOytdi9PsJU_k7Stop59aK7p103wB3hqjtdvbjDHwY5yHPsAi2c_3Q",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 9157615,
+      "sha256": "fb14ebc91a3698c3edbec2a1069287e61c18b8d16db22ab097c8e2cd865101f5"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 418,
+      "sha256": "ff128dc05c030929b152a98cf243220c5cbad9c6ba2a90550704ec504ccb76a0"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 7876,
+      "sha256": "5f12d6d9acf6fd2dfde5986118f05d1292fd2522f0ab3ae410dc73fe9b2d8d49"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/money.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 2026,
+      "sha256": "d8d6c5da4fe3588d782df69d8057881b17c303501173d59d396f006248d8011d"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/globe.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 1662,
+      "sha256": "84ba7b645038748293f26ad591384403e58d5ceb53f39a422b9499ac6489d612"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/styles/slider/public/2021-06/122876410-c6627200-d335-11eb-9b37-f89cf1a0b8a9.png?itok=Q6XCEerJ",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 220786,
+      "sha256": "c39350e5f22007487adcedb3e2adca46e5bf5c078eae267af5716237d7592c0a"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/styles/slider/public/2021-09/Screenshot%202021-09-19%20220018.png?itok=zH-sY57y",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 244274,
+      "sha256": "4b459bd42464dbd3e9f1286056991d3cae59bd8ce7c01f67bf02ad5d9c27f544"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/styles/slider/public/2021-09/sdgs-globalgoalsforsustainabledevelopment.jpg?itok=u7MZETCR",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 52138,
+      "sha256": "5e84d8bf79afcdf8b93d4084e19519cf7121824d62658f4893b9563db1d86a14"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/styles/slider/public/2021-09/Screenshot%202021-09-19%20215257.png?itok=DadkxBey",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 87455,
+      "sha256": "308a28579a056a89090d65bc9bcd182009ee552364f530417f9f8e370900848c"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/heart.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 1044,
+      "sha256": "e522eed802338f982bccb1e7d1c102d338e989ce87bbccd8816eb018a63e314b"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 716275,
+      "sha256": "ab3cf2853da5b4e816b0efd421ed009edcf592a10a6d9a8926ceae2ba0a76885"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_nkz_isKWsTCd2zHS2bVUOgHYdm0hibly1TXnoLavl-M.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 44666,
+      "sha256": "9deb5d155045f6b61d3886110f70aea4df8690d2060d386e1f1a03bc0059cb86"
+    },
+    {
+      "url": "https://cdn.rollbar.com/rollbarjs/refs/tags/v2.26.3/rollbar.min.js",
+      "status": -1,
+      "mimeType": "x-unknown",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-LE7SVWDLTL",
+      "status": -1,
+      "mimeType": "x-unknown",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/hero-banner-homepage.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 374527,
+      "sha256": "be5aabc8a9d3fc11595f9815265b4d2cc4887d199e61e5a9d752edb436d38c38"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenditure",
+      "status": 301,
+      "mimeType": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/un-secretariat-financials/expenditure",
+      "status": 301,
+      "mimeType": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/about-un-transparency-gateway",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 18863,
+      "sha256": "a51458780f29da28cf7d3c7ad33049589886c27715e8ac51f9b307df9d015cbd"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_0uZsc1fdfUX0bjmp8sngP1Dew6COLmveKtC1gJJhTrQ.css?delta=0&language=en&theme=server_theme&include=eJxdjUEOwjAMBD-Ukicht13SIjtG3rSQvh5ExYXbzsxhJxWy51GINJ3bQEoBf1x9_jQP5Dm2h-hF7vI6RfUw0fVAImJHXNsCQ755bYM8Qbe_UtRH0YGt61pLYmeDfd_fSSc1Pw",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 2310,
+      "sha256": "2b5ca78d87e06d2ddc2fe35e626a74b3a8bce8ac858a8af1466d5cd2da69df8c"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_BSqmixn7RmY6TeSJVJSep45PsmwBNSnEaIkbmS8gies.css?delta=1&language=en&theme=server_theme&include=eJxdjUEOwjAMBD-Ukicht13SIjtG3rSQvh5ExYXbzsxhJxWy51GINJ3bQEoBf1x9_jQP5Dm2h-hF7vI6RfUw0fVAImJHXNsCQ755bYM8Qbe_UtRH0YGt61pLYmeDfd_fSSc1Pw",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 13535,
+      "sha256": "a27f12205dbccaab37555146619cf40d72bdde02ad25e0dc9c9907f55dfd2906"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_eBz--6K7HmvhoaC3C9IUt-vgzP-3qWAekx8ZWLUHqj8.css?delta=3&language=en&theme=server_theme&include=eJxdjUEOwjAMBD-Ukicht13SIjtG3rSQvh5ExYXbzsxhJxWy51GINJ3bQEoBf1x9_jQP5Dm2h-hF7vI6RfUw0fVAImJHXNsCQ755bYM8Qbe_UtRH0YGt61pLYmeDfd_fSSc1Pw",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 9156275,
+      "sha256": "714a219ac2d8d431e503fa092880501ea98fb71fdcd1ae707ede21b9b22e7488"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/hero-banner-president.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 352258,
+      "sha256": "54dd454b500aa18278fcfce4f00167c3cd76afd88c935cdba1d2e7ae98b69033"
+    },
+    {
+      "url": "https://open.un.org/resources/un-system-financial-data-standards",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 18704,
+      "sha256": "4440e970bef7db37b99e28696dacc711d703eafeefcc5a4817d4d1044a25654a"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/inline-images/Data-Standards.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 176541,
+      "sha256": "87e326be3eed26bac9339bf6df21dbf6e76394ed1100e0f500fda6c015ec364f"
+    },
+    {
+      "url": "https://open.un.org/resources/un-development-system-funding-compact",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 18201,
+      "sha256": "de58d82b7c58c98a565ff373f89bf0f42c7440742ed2b1963a292e33ed039526"
+    },
+    {
+      "url": "https://open.un.org/resources/un-development-system-financing-report",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 17564,
+      "sha256": "3066bb495070002266dd10599fb3443691e69561a912a99d6e26e3a870c1f62d"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/inline-images/eight%20UN%20System%20Financing%20Report_2.PNG",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 122783,
+      "sha256": "608d294e2486862e49ebe01009841537503393bb6fd959c8614412f2af451948"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/revenue?tab=first",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 7315321,
+      "sha256": "e1b1d88374b70e36b7c689f3ab391bd489ec0715757344a5f72b4ff782abe21b"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/revenue?tab=second",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 7315322,
+      "sha256": "5290c477b6186d0a47cbe4de8b117cc15d8337450a29501d37bf72cabca647e5"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenditure?tab=first",
+      "status": 301,
+      "mimeType": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenditure?tab=second",
+      "status": 301,
+      "mimeType": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/un-secretariat-financials/expenditure?tab=first",
+      "status": 301,
+      "mimeType": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/un-secretariat-financials/expenditure?tab=second",
+      "status": 301,
+      "mimeType": "text/html; charset=utf-8",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030532578&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=1374052796.1795030538&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1100&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118897920~118897930~120213116~120385422~120469145~120469153~121246026~121246034~123785234&sid=1795030537&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Frevenue&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6348",
+      "status": 204,
+      "mimeType": "text/plain",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za200zd871688828xf1&_p=1795030532578&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&_eu=AEAAAAQ&ae=a&cid=1374052796.1795030538&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1100&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938469~118897920~118897930~120213116~120385422~120469145~120469153~121246026~121246034~123785234&dl=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Frevenue%3Ftab%3Dsecond&dr=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Frevenue&sid=1795030537&sct=1&seg=1&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_et=13935&tfd=25627",
+      "status": 204,
+      "mimeType": "text/plain",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyAKdld4n6nQDnIdCcZjVpv8r0p3lPbb55Y",
+      "status": 200,
+      "mimeType": "text/javascript; charset=UTF-8",
+      "bytes": 324223,
+      "sha256": "6f2d8b2f71896347605ed8a702079bee322f778f7aa9395660e202b6f8309fb2"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps-api-v3/api/js/66/13d/common.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 131359,
+      "sha256": "00857a6f3c0d1a2736d5f49e72220d1f1ec2822f5f8d1edca2c2b6f5ec19c20a"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps-api-v3/api/js/66/13d/util.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 318893,
+      "sha256": "a4e29512c80804c4d6c5e074dfaef9ad487609b170da84473222906ecdcdc606"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps-api-v3/api/js/66/13d/geocoder.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 5901,
+      "sha256": "fcbcd5781694b1b81a5b2d17bbfc9fb1eccb1a3e1ffce7cb6d5d1348c904e4c9"
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030565249&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&_eu=AAAAAAQ&cid=1374052796.1795030538&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1100&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118897920~118897930~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795030537&sct=1&seg=1&dl=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Fexpenses&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_ee=1&tfd=8483",
+      "status": 204,
+      "mimeType": "text/plain",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za200zd871688828xf1&_p=1795030565249&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&_eu=AEAAAAQ&ae=a&cid=1374052796.1795030538&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1100&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938468~118897920~118897930~120213116~120385423~120469145~120469153~121246026~121246034&dl=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Fexpenses%3Ftab%3Dsecond&dr=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Fexpenses&sid=1795030537&sct=1&seg=1&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_et=12085&tfd=20571",
+      "status": 204,
+      "mimeType": "text/plain",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030590380&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&_eu=AAAAAAQ&cid=1374052796.1795030538&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1100&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118897920~118897930~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795030537&sct=1&seg=1&dl=https%3A%2F%2Fopen.un.org%2Fun-secretariat-financials%2Fexpenses&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_ee=1&tfd=5731",
+      "status": 204,
+      "mimeType": "text/plain",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/revenue",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 7315290,
+      "sha256": "8c1696cac9fb41f11b448b31bab59ab22abdc86d74f188c40388f17607d8249a"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_0uZsc1fdfUX0bjmp8sngP1Dew6COLmveKtC1gJJhTrQ.css?delta=0&language=en&theme=server_theme&include=eJxdjUsOgzAMBS8UmiNVJrwGKjtGfuknnL5S2bEbzSymqJAjz0KkcrKBlAqm4oG8xGsXvclTvqdoHia6HUhEvBH3vsKQH976JB_Q7VKq-iw6sQ_dWk0c7LD_8Qft6DCv",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 2310,
+      "sha256": "2b5ca78d87e06d2ddc2fe35e626a74b3a8bce8ac858a8af1466d5cd2da69df8c"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_SlcUj93dDBfX4dLxJPKFRfJ7h2IjoEP2eXg7oslICjA.css?delta=1&language=en&theme=server_theme&include=eJxdjUsOgzAMBS8UmiNVJrwGKjtGfuknnL5S2bEbzSymqJAjz0KkcrKBlAqm4oG8xGsXvclTvqdoHia6HUhEvBH3vsKQH976JB_Q7VKq-iw6sQ_dWk0c7LD_8Qft6DCv",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 13489,
+      "sha256": "2948dc3d45710bb9b0844ca4be994ebea5229702a13a2cd95da8dacfad747b14"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css",
+      "status": 200,
+      "mimeType": "text/css; charset=utf-8",
+      "bytes": 31000,
+      "sha256": "799aeb25cc0373fdee0e1b1db7ad6c2f6a0e058dfadaa3379689f583213190bd"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/css/css_eBz--6K7HmvhoaC3C9IUt-vgzP-3qWAekx8ZWLUHqj8.css?delta=3&language=en&theme=server_theme&include=eJxdjUsOgzAMBS8UmiNVJrwGKjtGfuknnL5S2bEbzSymqJAjz0KkcrKBlAqm4oG8xGsXvclTvqdoHia6HUhEvBH3vsKQH976JB_Q7VKq-iw6sQ_dWk0c7LD_8Qft6DCv",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 9156275,
+      "sha256": "714a219ac2d8d431e503fa092880501ea98fb71fdcd1ae707ede21b9b22e7488"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 418,
+      "sha256": "ff128dc05c030929b152a98cf243220c5cbad9c6ba2a90550704ec504ccb76a0"
+    },
+    {
+      "url": "https://open.un.org/modules/contrib/google_tag/js/gtag.js?tffn9o",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 1352,
+      "sha256": "e76e42e335f827bdaa2c2f4d2fe26653cde16b3e9363b4855c0899c0e5065ab7"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 7876,
+      "sha256": "5f12d6d9acf6fd2dfde5986118f05d1292fd2522f0ab3ae410dc73fe9b2d8d49"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/logo-en.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 16442,
+      "sha256": "693d725b527e1b51d6be12a84e26e06b4b4001030bf8bae3052991c2cf93ea1d"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/logo-en-reverse.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 19755,
+      "sha256": "979420e754adf0d5939a955eed5d6f4e521a2fcd0f2ebc56f8da194b9852e2f9"
+    },
+    {
+      "url": "https://open.un.org/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 78748,
+      "sha256": "39a546ea9ad97f8bfaf5d3e0e8f8556adb415e470e59007ada9759dce472adaa"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 716275,
+      "sha256": "ab3cf2853da5b4e816b0efd421ed009edcf592a10a6d9a8926ceae2ba0a76885"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/loader.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 62428,
+      "sha256": "369ae154eab37b7ada7776b934833183bb053ebd1d0255f70ef8944f65cabb0c"
+    },
+    {
+      "url": "https://open.un.org/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 649,
+      "sha256": "f6bf1a0180744cff8b0f5df4a92ddf1a16ac311f675a65798ccfda1b207d442b"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-LE7SVWDLTL",
+      "status": 200,
+      "mimeType": "application/javascript; charset=UTF-8",
+      "bytes": 508605,
+      "sha256": "edb9067a5ca7e6d50aa286590e6aca29bcaf4d3d3019e52c4c9ec4aacb03744c"
+    },
+    {
+      "url": "https://cdn.rollbar.com/rollbarjs/refs/tags/v2.26.3/rollbar.min.js",
+      "status": 200,
+      "mimeType": "application/javascript",
+      "bytes": 80441,
+      "sha256": "bed1778c3b66bf37175a52e38a2e0327aab40a938991914a8bb662b964745b64"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/hero-banner-system-revenue.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 299323,
+      "sha256": "e541507d020b5b1763be4726fc1d83d35d93ff2e19e949f767addc6800b5741e"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.woff2?v=4.7.0",
+      "status": 200,
+      "mimeType": "font/woff2",
+      "bytes": 77160,
+      "sha256": "2adefcbc041e7d18fcf2d417879dc5a09997aa64d675b7a3c4b6ce33da13f3fe"
+    },
+    {
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "status": -1,
+      "mimeType": "x-unknown",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/download.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 1214,
+      "sha256": "7dd81944289eefdc7cee6cfdb67a0857b6634fad2d0f1a30ddcc85a7dc7085df"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/arrow_up.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 252,
+      "sha256": "b6147524625cba173621b85a5e286f5ec8d2e78a51f9465968cba85a80717670"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/arrow_down.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 249,
+      "sha256": "8fc6fe54f0be0c27cc4a8684fb3e616d26ff405b0ba2328a169495195381289d"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/finger_swipe.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 1763,
+      "sha256": "a7857a44e61e60628cf86bb4469039cb8dc85fa0a4714d35be26601e3b5b8531"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/loader.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 49299,
+      "sha256": "15f9c7dcb6d3f3fd50ac55a55f8a4168652122756d7763c13c333c9d4b8a36f0"
+    },
+    {
+      "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795031210817&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=977917115.1795031215&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1100&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118897920~118897930~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795031215&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Frevenue&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6642",
+      "status": 204,
+      "mimeType": "text/plain",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/css/core/tooltip.css",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 1524,
+      "sha256": "2cb6d99c8ba2262a4d0c6d0333a35b67be6d4db6c5a7d2c4a9cff74e5970e4f6"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/css/util/util.css",
+      "status": 200,
+      "mimeType": "text/css",
+      "bytes": 12720,
+      "sha256": "e9c9244f08810a7573b16fd89288d4587f617de4c005b3e4d74ee034b6dbf280"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_default_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 269363,
+      "sha256": "7e7e72eecf6a4fb2981627eb8d15b947d394398db4e67c7ca7705749cdb2f832"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_graphics_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 24811,
+      "sha256": "9ad0d8bf9e4659eb773ec937a69b25c1e8869b17c43acd258f01e268f0194088"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_ui_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 519614,
+      "sha256": "0867ee1df230c80dc1601a8c56c499fabe444ab3ec173ce8b901444560c8816d"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_corechart_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 8077,
+      "sha256": "30c48eef4e305a1f7e77d50dcac4b5f7baf250b0d55dfbab468db645bfb13c65"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_treemap_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 38578,
+      "sha256": "6f87f0d0dd3676a9edfbcb6482391d1fa6000ae165f568c13809b9ebc65a6250"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.woff2?v=4.7.0",
+      "status": 200,
+      "mimeType": "font/woff2",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 2238132,
+      "sha256": "10a304ff4115d0d5e8051fdef6134a8045bf8e478084970fae3e453b784da4fa"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/hero-banner-system-expenses.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 259705,
+      "sha256": "0854524a8b5fbcb58c9510dbe1959bf076399957ee6ac44f127346fcb6ef6fe4"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_geo_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 5989,
+      "sha256": "942d2f1d42ecb80ad20154c4c880839281b4e1f621854a3db03ea6ac304285a6"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/js/jsapi_compiled_geochart_module.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 40706,
+      "sha256": "51d1bc719dfc930bdeab5a66c70087bf041d6e656fd662de9118b842d9e6524a"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/geochart/10/info/mapList.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 6644,
+      "sha256": "a6696f96941c0d04d850c32bae12fc76a2b00007c6e3baa2f5adb06c5cd6db33"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/geochart/10/mapfiles/world_COUNTRIES.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 218525,
+      "sha256": "3adf58cf233a53ddabb45b02e98fb7f93216cf1ea8b789a0080af9fe8a057c57"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/regioncoder/0//geocodes/countries_en.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 5922,
+      "sha256": "5deeaa33f9185a70ae252bae310e972aa25b6be8d03b60f951047d570157c8a7"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyAKdld4n6nQDnIdCcZjVpv8r0p3lPbb55Y",
+      "status": 200,
+      "mimeType": "text/javascript; charset=UTF-8",
+      "bytes": 324861,
+      "sha256": "968a7fe2e315c3abc86c06bf1ae7f7f65695bc0a0f04f94a67f649a7cda1ec0c"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+      "status": 200,
+      "mimeType": "application/json; charset=UTF-8",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1b/common.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 131276,
+      "sha256": "0f91493a13dba4d6606f68e958078576038413c76f7ddc2780c39309a6731c19"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1b/util.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 318897,
+      "sha256": "bbb0c672a9f25ee10a893f1fc2816a9f0b5502315b1dc7bd92f24cb35c5b4f90"
+    },
+    {
+      "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1b/geocoder.js",
+      "status": 200,
+      "mimeType": "text/javascript",
+      "bytes": 5901,
+      "sha256": "9ad258adae8f501eaa6362d09ddcd2c3cea8cce48f9b0113b3b91d5b438fc903"
+    },
+    {
+      "url": "https://open.un.org/un-secretariat-financials/expenses",
+      "status": 200,
+      "mimeType": "text/html; charset=UTF-8",
+      "bytes": 785875,
+      "sha256": "d520fa2a6c82736812467d4c28d0c99a8b322cb90b7fa14a38ea6c501fff4fd8"
+    },
+    {
+      "url": "https://open.un.org/themes/custom/server_theme/dist/images/hero-banner-secretariat-expenses.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 357570,
+      "sha256": "87e867f2a8cc48775f79e15274005b5da90e3f83af0380962b6c15f2cd0151f7"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.woff?v=4.7.0",
+      "status": 200,
+      "mimeType": "font/woff",
+      "bytes": 98024,
+      "sha256": "ba0c59deb5450f5cb41b3f93609ee2d0d995415877ddfa223e8a8a7533474f07"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.ttf?v=4.7.0",
+      "status": 200,
+      "mimeType": "font/ttf",
+      "bytes": 165548,
+      "sha256": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.svg?v=4.7.0",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 444379,
+      "sha256": "ad6157926c1622ba4e1d03d478f1541368524bfc46f51e42fe0d945f7ef323e4"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.eot?v=4.7.0",
+      "status": 200,
+      "mimeType": "application/vnd.ms-fontobject",
+      "bytes": 165742,
+      "sha256": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/stable/images/core/throbber-active.gif",
+      "status": 200,
+      "mimeType": "image/gif",
+      "bytes": 1275,
+      "sha256": "062268e4f6a4adede833476d862fe1dd4cf78f4d147737324922bc269f502a62"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/stable/images/core/loading-small.gif",
+      "status": 200,
+      "mimeType": "image/gif",
+      "bytes": 2112,
+      "sha256": "b8a9d1a6b4ef69cff6a610ed865393208b7ade94a5199517a7b8c2fb166beda6"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/misc/menu-expanded.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 106,
+      "sha256": "71044970e802b0cf12ff5cb2e20a5910192e473a2968385f99c2987d3a4d0231"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/icons/ee0000/required.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 513,
+      "sha256": "1107824fee57311554e87b7ebf3da2f518124457e2b0df8bfdd22870dfbb2548"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/icons/e32700/error.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 679,
+      "sha256": "d665da63811ead02f6df6ac2ce1db95dbd8969fc5dee014f905508d0e3d47e9b"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/misc/help.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 294,
+      "sha256": "667108875a645588c95866ccbac0840c3b22c3a45c1c49ac5d84a3c28d16b031"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/misc/feed.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 462,
+      "sha256": "be2c33eeea9e761795209e52fa6624ba7871bbc87a7d7e10b0a689e11c209790"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/misc/menu-collapsed.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 105,
+      "sha256": "bf38e36e83c03851ef6ad378a251217256a9a42547beea0d57fcbb8031241034"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/misc/menu-collapsed-rtl.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 107,
+      "sha256": "20d0ca675e353c3f85847053786b6299eabb11fa4ecf15345557638dfc463be5"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/icons/73b355/check.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 334,
+      "sha256": "18eb607df3924ebaa3eb4994c8cf257458b74afabf4ab5ce921e8337cabeb254"
+    },
+    {
+      "url": "https://open.un.org/themes/contrib/classy/images/icons/e29700/warning.svg",
+      "status": 200,
+      "mimeType": "image/svg+xml",
+      "bytes": 412,
+      "sha256": "8000f5642f52ebc87bf6a6f444d9600f7ade79f79febc01212f465acfa52a7d7"
+    },
+    {
+      "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/fonts/fontawesome-webfont.eot?",
+      "status": 200,
+      "mimeType": "application/vnd.ms-fontobject",
+      "bytes": 165742,
+      "sha256": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979"
+    },
+    {
+      "url": "https://www.gstatic.com/charts/51/css/util/close_box.gif",
+      "status": 200,
+      "mimeType": "image/gif",
+      "bytes": 65,
+      "sha256": "9a7b22f2e1450a331f84b808d138a5f4aa5930a2c701a2cd1a6e9a33cf948247"
+    },
+    {
+      "url": "https://ssl.gstatic.com/editor/button-bg.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 422,
+      "sha256": "dbd262f16c82f8fa57a097aa58541dcb298548645b0a0304b8083fd3318c528a"
+    },
+    {
+      "url": "https://ssl.gstatic.com/editor/editortoolbar.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 2759,
+      "sha256": "3ee65cc9893738cbebc8208164c8e0eca159f63280e5084a448e01fe4f1db662"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "origin": "https://open.un.org",
+  "pages": {
+    "/": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 39859,
+      "title": "Home | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-secretariat-financials/expenses",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenses",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_nkz_isKWsTCd2zHS2bVUOgHYdm0hibly1TXnoLavl-M.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxdjFsKgDAMBC_U2CNJrCFWoylpEY9vfYH6sQvDwLAqC7UF2XM9x19ucMTNmYp0aJ5FOxSXyVaylmT2dYApSQxYoi5vdZUgDGglP6IMNNPdgRwspr-7AE6AXMPT8T3ZDvihQhE"
+      ]
+    },
+    "/un-systems-financials/expenditure": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 2238132,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure?tab=first",
+        "https://open.un.org/un-systems-financials/expenditure?tab=second",
+        "https://open.un.org/un-systems-financials/expenses",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-systems-financials/expenditure?tab=first": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 2238132,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure?tab=first",
+        "https://open.un.org/un-systems-financials/expenditure?tab=second",
+        "https://open.un.org/un-systems-financials/expenses",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/about-un-transparency-gateway": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/about-un-transparency-gateway",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 18863,
+      "title": "About the UN Transparency Gateway | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/resources/un-system-financial-data-standards": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/resources/un-system-financial-data-standards",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 18704,
+      "title": "UN System Financial Data Standards | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-secretariat-financials/expenses": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 785875,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=first",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=second",
+        "https://open.un.org/un-secretariat-financials/expenses",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-systems-financials/expenses": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 2238132,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure?tab=first",
+        "https://open.un.org/un-systems-financials/expenditure?tab=second",
+        "https://open.un.org/un-systems-financials/expenses",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/resources/un-development-system-funding-compact": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/resources/un-development-system-funding-compact",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 18201,
+      "title": "UN Development System Funding Compact | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/sitemap_index.xml": {
+      "status": 404,
+      "finalUrl": "https://open.un.org/sitemap_index.xml",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 12056,
+      "title": "Page not found | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/sitemap_index.xml",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_uWWDCc8AK45e0fAcygeYiy0T6YoTnEqWhkiRwv0-3zc.js?scope=header&delta=0&language=en&theme=server_theme&include=eJwrys_JSUos0k_PyU9KzNEpTi0qSy2KL8lIzU2FiukWJxdlFpQUAwBjxRCZ",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_0az8dc8m56i_ktZuPHmTo5yCrUgancww4lMRY4JR0Kw.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJwrys_JSUos0k_PyU9KzNEpTi0qSy2KL8lIzU2FiukWJxdlFpQUAwBjxRCZ"
+      ]
+    },
+    "/un-systems-financials/expenditure?tab=second": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 2238132,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure?tab=first",
+        "https://open.un.org/un-systems-financials/expenditure?tab=second",
+        "https://open.un.org/un-systems-financials/expenses",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-secretariat-financials/expenditure": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 785875,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=first",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=second",
+        "https://open.un.org/un-secretariat-financials/expenses",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/resources/un-development-system-financing-report": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/resources/un-development-system-financing-report",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 17564,
+      "title": "UN Development System Financing Report | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-secretariat-financials/expenditure?tab=second": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 785875,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=first",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=second",
+        "https://open.un.org/un-secretariat-financials/expenses",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-systems-financials/revenue": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/revenue",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 7315290,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue",
+        "https://open.un.org/un-systems-financials/revenue?tab=first",
+        "https://open.un.org/un-systems-financials/revenue?tab=second"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/sitemap.xml": {
+      "status": 404,
+      "finalUrl": "https://open.un.org/sitemap.xml",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 12056,
+      "title": "Page not found | UN Transparency Portal",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/sitemap.xml",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_uWWDCc8AK45e0fAcygeYiy0T6YoTnEqWhkiRwv0-3zc.js?scope=header&delta=0&language=en&theme=server_theme&include=eJwrys_JSUos0k_PyU9KzNEpTi0qSy2KL8lIzU2FiukWJxdlFpQUAwBjxRCZ",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_0az8dc8m56i_ktZuPHmTo5yCrUgancww4lMRY4JR0Kw.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJwrys_JSUos0k_PyU9KzNEpTi0qSy2KL8lIzU2FiukWJxdlFpQUAwBjxRCZ"
+      ]
+    },
+    "/un-systems-financials/revenue?tab=second": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/revenue?tab=second",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 7315322,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue",
+        "https://open.un.org/un-systems-financials/revenue?tab=first",
+        "https://open.un.org/un-systems-financials/revenue?tab=second"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-secretariat-financials/expenditure?tab=first": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 785875,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=first",
+        "https://open.un.org/un-secretariat-financials/expenditure?tab=second",
+        "https://open.un.org/un-secretariat-financials/expenses",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    },
+    "/un-systems-financials/revenue?tab=first": {
+      "status": 200,
+      "finalUrl": "https://open.un.org/un-systems-financials/revenue?tab=first",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 7315321,
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "internalLinks": [
+        "https://open.un.org/",
+        "https://open.un.org/about-un-transparency-gateway",
+        "https://open.un.org/resources/un-development-system-financing-report",
+        "https://open.un.org/resources/un-development-system-funding-compact",
+        "https://open.un.org/resources/un-system-financial-data-standards",
+        "https://open.un.org/un-secretariat-financials/expenditure",
+        "https://open.un.org/un-systems-financials/expenditure",
+        "https://open.un.org/un-systems-financials/revenue",
+        "https://open.un.org/un-systems-financials/revenue?tab=first",
+        "https://open.un.org/un-systems-financials/revenue?tab=second"
+      ],
+      "forms": [],
+      "languageAlternates": [],
+      "scripts": [
+        "/sites/default/files/js/js_UjTmuJ6PokfqrKz0hAKNZ36FFoST2p9jQXNhUvrNOho.js?scope=header&delta=0&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/modules/contrib/google_tag/js/gtag.js?tffn9o",
+        "/sites/default/files/js/js_anwbgC3OS_RFtmmw2JM98odAQ2PcW46DgwDUIn84Re8.js?scope=header&delta=2&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+        "/sites/default/files/js/js_nKUsQy9VUamxxZgaNqndCKsRoiTqKDtbkGc2gtQBXdA.js?scope=footer&delta=1&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj",
+        "//www.gstatic.com/charts/loader.js",
+        "/sites/default/files/js/js_oGuVR9SmYwERMGg-D8hM_8Tg-pBiNXopkUpOfw4yL-s.js?scope=footer&delta=3&language=en&theme=server_theme&include=eJxVjNEKgCAMRX9I85NkyZjGbLKN6PMTKqiHe-By4JAIMWYHSjQR6P8X2OAMKswraCKWFTgY6oGakXuaizAGtwLeZP-quxRLBXV7hVfs-HSiFW3D7QIH0DLj"
+      ]
+    }
+  },
+  "canonicalPages": [
+    "https://open.un.org/",
+    "https://open.un.org/about-un-transparency-gateway",
+    "https://open.un.org/resources/un-development-system-financing-report",
+    "https://open.un.org/resources/un-development-system-funding-compact",
+    "https://open.un.org/resources/un-system-financial-data-standards",
+    "https://open.un.org/un-secretariat-financials/expenses",
+    "https://open.un.org/un-systems-financials/expenses",
+    "https://open.un.org/un-systems-financials/revenue"
+  ],
+  "inventoryMethod": "Recursively followed all same-origin hyperlinks from homepage, including query variants; recorded final redirect URLs. Probed sitemap.xml and sitemap_index.xml (both 404); robots.txt has no sitemap declaration. No HTML forms or language alternates on discovered pages. Dashboard-generated state/navigation requires browser verification.",
+  "linkedDocuments": [
+    "https://unsdg.un.org/download/453/684",
+    "https://unsdg.un.org/sites/default/files/2024-06/Funding%20compact_English.pdf",
+    "https://ecosoc.un.org/sites/default/files/2024-04/Final-Global-Level-Monitoring-and-Reporting-Framework-for-Funding-Compact.pdf"
+  ],
+  "scopeNotes": [
+    "External editorial links to UN/CEB/UNSDG and financingun.report are outbound resources, not parts of open.un.org. Preserve link URLs; include linked downloadable reference documents.",
+    "Admin/user/search endpoints are not linked public site content; robots disallows them.",
+    "Mobile menu invokes Drupal.behaviors.themeServerGeneral.openNav() and requires Drupal custom bundle."
+  ]
+}

@@ -1,0 +1,6 @@
+[project]
+name = "open-un-org-archive"
+version = "0.1.0"
+description = "Capture and self-host the legacy UN Transparency Portal"
+requires-python = ">=3.11"
+dependencies = ["har2warc==1.0.4", "wacz==0.6.0"]

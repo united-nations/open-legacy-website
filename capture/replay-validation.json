@@ -1,0 +1,391 @@
+{
+  "expectedViewerProbes": [
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    }
+  ],
+  "archiveSha256": "40ac11ef098aadbe0013e00830def96591d1b1ea8f87ade4c00421fe7d2ccac2",
+  "unexpectedFailures": [],
+  "unexpectedHttpErrors": [],
+  "httpErrors": [
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193231im_/https://www.googletagmanager.com/a?v=3&t=l&pid=757087406&rv=6bh0&tag_exp=115938465~115938469~118897920~118897930~119863601~120213116~120385423~120469145~120469153~121246026~121246034~123785233&u=AAAAAAAAAAAAACCA&h=Ag&gtm=45je6bh0v871688828za200zd871688828xf1&ccid=71688828&cid=G-LE7SVWDLTL&l=S7.Y4.B27.E299.I1121.TC15.HTC0.F1084.C3~gtm.init_consent.S2.V2.E33~gtm.init.S0.V0.E32.TS5ogtautoevents.TI106.TE0.TS5ogt1pdatav2.TI108.TE0.TS5ccdgafirst.TI119.TE0.TS5setproductsettings.TI118.TE0.TS5ccdgaregscope.TI117.TE0.TS5ccdemdownload.TI116.TE0.TS5ccdemoutboundclick.TI115.TE0.TS5ccdempageview.TI114.TE0.TS5ccdemscroll.TI113.TE0.TS5ccdemsitesearch.TI112.TE0.TS5ccdemvideo.TI111.TE0.TS5ccdconversionmarking.TI110.TE0.TS5ccdgalast.TI109.TE24~gtm.js.S0.V0.E24.TS5gct.TI104.TE0~*.S0.V0.E22.TS5destga.TI101.TE1~gtm.dom.S0.V0.E8~gtm.load.S0.V0.E0~GA1370",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/api/c/id-45d7eac07683?all=1",
+      "status": 404
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194714im_/https://www.googletagmanager.com/a?v=3&t=l&pid=757087406&rv=6bh0&tag_exp=115938465~115938469~118897920~118897930~119863601~120213116~120385423~120469145~120469153~121246026~121246034~123785233&u=AAAAAAAAAAAAACCA&h=Ag&gtm=45je6bh0v871688828za200zd871688828xf1&ccid=71688828&cid=G-LE7SVWDLTL&l=S7.Y1.B26.E266.I1071.TC15.HTC0.F1064.C3~gtm.init_consent.S2.V2.E30~gtm.init.S0.V0.E29.TS5ogtautoevents.TI106.TE0.TS5ogt1pdatav2.TI108.TE0.TS5ccdgafirst.TI119.TE0.TS5setproductsettings.TI118.TE0.TS5ccdgaregscope.TI117.TE0.TS5ccdemdownload.TI116.TE0.TS5ccdemoutboundclick.TI115.TE0.TS5ccdempageview.TI114.TE0.TS5ccdemscroll.TI113.TE0.TS5ccdemsitesearch.TI112.TE0.TS5ccdemvideo.TI111.TE0.TS5ccdconversionmarking.TI110.TE22.TS5ccdgalast.TI109.TE22~gtm.js.S0.V0.E22.TS5gct.TI104.TE0~*.S0.V0.E20.TS5destga.TI101.TE1~gtm.dom.S0.V0.E6~gtm.load.S1.V0.E1~GA1285",
+      "status": 404
+    }
+  ],
+  "checkedAt": "2026-11-18T19:56:54.334Z",
+  "externalNetworkBlocked": true,
+  "blocked": [],
+  "failures": [
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193215js_/https://www.googletagmanager.com/gtag/js?id=G-LE7SVWDLTL",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193215js_/https://cdn.rollbar.com/rollbarjs/refs/tags/v2.26.3/rollbar.min.js",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193215mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194648mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194648mp_/https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795031209295&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=1209754645.1795031214&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118897920~118897930~119860442~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795031214&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fun-systems-financials%2Frevenue&dt=UN%20Transparency%20Portal%20%7C%20Peace%2C%20dignity%20and%20equality%20on%20a%20healthy%20planet.&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=7284",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193226mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193231mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193236mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193236mp_/https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030356837&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=30700694.1795030357&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~118897920~118897930~119860442~120213116~120385423~120469145~120469153~121246026~121246034~123785232&sid=1795030357&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fabout-un-transparency-gateway&dt=About%20the%20UN%20Transparency%20Gateway%20%7C%20UN%20Transparency%20Portal&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1226",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193241mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193241mp_/https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030361887&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=1565044988.1795030362&frm=0&ngs=1&pscdl=noapi&rcb=15&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~118897920~118897930~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795030362&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fresources%2Fun-system-financial-data-standards&dt=UN%20System%20Financial%20Data%20Standards%20%7C%20UN%20Transparency%20Portal&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1191",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193246mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193246mp_/https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030366877&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=84019561.1795030367&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118897920~118897930~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795030367&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fresources%2Fun-development-system-funding-compact&dt=UN%20Development%20System%20Funding%20Compact%20%7C%20UN%20Transparency%20Portal&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1173",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193251mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193251mp_/https://region1.google-analytics.com/g/collect?v=2&tid=G-LE7SVWDLTL&gtm=45je6bh0v871688828za208zd871688828xf1&_p=1795030371856&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&gdid=dMDhkMT&cid=1404701752.1795030372&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B153.0.8010.12%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.12&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~118897920~118897930~120213116~120385423~120469145~120469153~121246026~121246034~123785233&sid=1795030372&sct=1&seg=0&dl=https%3A%2F%2Fopen.un.org%2Fresources%2Fun-development-system-financing-report&dt=UN%20Development%20System%20Financing%20Report%20%7C%20UN%20Transparency%20Portal&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1191",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194705mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "https://open.un.org/un-systems-financials/expenses",
+      "error": "csp"
+    },
+    {
+      "url": "http://127.0.0.1:8777/open-un-org.wacz",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194714mp_/https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "net::ERR_FAILED"
+    }
+  ],
+  "errors": [],
+  "summaries": [
+    {
+      "route": "/",
+      "expectedFinalUrl": "https://open.un.org/",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193215mp_/https://open.un.org/",
+      "title": "Home | UN Transparency Portal",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \n\nWelcome to the Transparency Gateway\n\nThe gateway at open.un.org is designed to facilitate access to transparency information from across the UN System and the UN Secretariat.\n\nUN System Financial Statistics\n\nBased on financial statistics from the UN System Chief Executives Board for Coordination (CEB), these dashboards provide a basic overview of revenue and expenses across virtually a",
+      "svg": 0,
+      "canvas": 0,
+      "selectors": 0
+    },
+    {
+      "route": "/un-systems-financials/revenue",
+      "expectedFinalUrl": "https://open.un.org/un-systems-financials/revenue",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194648mp_/https://open.un.org/un-systems-financials/revenue",
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \n\nHow is the UN System Funded?\n\nThe work of the UN System is financially supported by many contributors. Use the dashboards below to explore who is contributing to the UN System, which organizations they fund, and what type of contributions they make. You can explore the data by contributor or recipient UN System entity.\n\n \n\nThe data is based on financial statistics from the UN Chief Exe",
+      "svg": 2,
+      "canvas": 0,
+      "selectors": 1
+    },
+    {
+      "route": "/un-systems-financials/expenditure",
+      "expectedFinalUrl": "https://open.un.org/un-systems-financials/expenses",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193226mp_/https://open.un.org/un-systems-financials/expenses",
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \n\nHow is the UN System spending?\n\nUN System implement activities across the world. Use the dashboards below to explore where funds are spent, which organizations spend it, and the function of their work. \n\n \n\nThe data is based on financial statistics from the UN Chief Executive Board and the UN Data Standards.\n\nBy Location\nBy UN System Entity\n2013\n2014\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n",
+      "svg": 1,
+      "canvas": 0,
+      "selectors": 1
+    },
+    {
+      "route": "/un-secretariat-financials/expenditure",
+      "expectedFinalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193231mp_/https://open.un.org/un-secretariat-financials/expenses",
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \n\nHow is the UN Secretariat spending?\n\nThe UN Secretariat with its departments, commissions, offices and missions is a key part of the broader UN System. Use the dashboards below to explore UN Secretariat spending by priority area, by entity, and by type of funding. \n\n \n\nThe data combines figures from the UN Secretariat Programme Budget and audited financial statements to provide a simpl",
+      "svg": 2,
+      "canvas": 0,
+      "selectors": 1
+    },
+    {
+      "route": "/about-un-transparency-gateway",
+      "expectedFinalUrl": "https://open.un.org/about-un-transparency-gateway",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193236mp_/https://open.un.org/about-un-transparency-gateway",
+      "title": "About the UN Transparency Gateway | UN Transparency Portal",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \nAbout\n\nThe gateway at open.un.org facilitates access to transparency information on the family of UN System organizations. It helps public users gain a simplified overview of UN System, as well as UN Secretariat finances. It also offers links to transparency portals from virtually all UN System organizations. \n\nAbout the UN Transparency Gateway\n\nWelcome to open.un.org – the UN Transpare",
+      "svg": 0,
+      "canvas": 0,
+      "selectors": 0
+    },
+    {
+      "route": "/resources/un-system-financial-data-standards",
+      "expectedFinalUrl": "https://open.un.org/resources/un-system-financial-data-standards",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193241mp_/https://open.un.org/resources/un-system-financial-data-standards",
+      "title": "UN System Financial Data Standards | UN Transparency Portal",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \nData Standards\n\nThe UN Data Standards for Financial Reporting prescribe how the UN family reports aggregate system-wide financial data. They help ensure statistics on system-wide revenues and expenses can be aligned, disaggregated, and compared.\n\nUN System Financial Data Standards\n\nThe UN financial data standards prescribe how UN System entities must align their financial data for syste",
+      "svg": 0,
+      "canvas": 0,
+      "selectors": 0
+    },
+    {
+      "route": "/resources/un-development-system-funding-compact",
+      "expectedFinalUrl": "https://open.un.org/resources/un-development-system-funding-compact",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193246mp_/https://open.un.org/resources/un-development-system-funding-compact",
+      "title": "UN Development System Funding Compact | UN Transparency Portal",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \nUN Funding Compact\n\nThe UN Funding Compact marks a fundamental shift in how the UN and Member States enable the transformative, collaborative action needed to help countries achieve the 2030 Agenda.\n\nUN Development System Funding Compact\n\nAt the UN General Assembly Summit on the Sustainable Development Goals (SDGs), on 18 and 19 September 2023, world leaders recognized the urgent need f",
+      "svg": 0,
+      "canvas": 0,
+      "selectors": 0
+    },
+    {
+      "route": "/resources/un-development-system-financing-report",
+      "expectedFinalUrl": "https://open.un.org/resources/un-development-system-financing-report",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118193251mp_/https://open.un.org/resources/un-development-system-financing-report",
+      "title": "UN Development System Financing Report | UN Transparency Portal",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \nUN System Financing Report\n\nThe annual report on Financing the UN Development System is the result of a longstanding partnership between the Dag Hammarskjöld Foundation and the United Nations Multi-Partner Trust Fund Office. It provides a bird's eye view and expert analyses on financing flows to and from the UN System.  \n\nUN Development System Financing Report\n\nThe Financing the United ",
+      "svg": 0,
+      "canvas": 0,
+      "selectors": 0
+    },
+    {
+      "route": "/un-systems-financials/expenses",
+      "expectedFinalUrl": "https://open.un.org/un-systems-financials/expenses",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194705mp_/https://open.un.org/un-systems-financials/expenses",
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \n\nHow is the UN System spending?\n\nUN System implement activities across the world. Use the dashboards below to explore where funds are spent, which organizations spend it, and the function of their work. \n\n \n\nThe data is based on financial statistics from the UN Chief Executive Board and the UN Data Standards.\n\nBy Location\nBy UN System Entity\n2013\n2014\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n",
+      "svg": 1,
+      "canvas": 0,
+      "selectors": 1
+    },
+    {
+      "route": "/un-secretariat-financials/expenses",
+      "expectedFinalUrl": "https://open.un.org/un-secretariat-financials/expenses",
+      "coldStart": true,
+      "frame": "http://127.0.0.1:8777/replay/w/id-45d7eac07683/:37a8eec1ce19687d132fe29051dca629d164e2c4958ba141d5f4133a33f0688f/20261118194714mp_/https://open.un.org/un-secretariat-financials/expenses",
+      "title": "UN Transparency Portal | Peace, dignity and equality on a healthy planet.",
+      "text": "Skip to main content\nWelcome to the United Nations\nHome\nUN System Financials \nUN Secretariat Financials \nMore \n\nHow is the UN Secretariat spending?\n\nThe UN Secretariat with its departments, commissions, offices and missions is a key part of the broader UN System. Use the dashboards below to explore UN Secretariat spending by priority area, by entity, and by type of funding. \n\n \n\nThe data combines figures from the UN Secretariat Programme Budget and audited financial statements to provide a simpl",
+      "svg": 2,
+      "canvas": 0,
+      "selectors": 1
+    }
+  ]
+}

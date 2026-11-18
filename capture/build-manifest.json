@@ -1,0 +1,28 @@
+{
+  "harEntries": 114,
+  "artifacts": [
+    {
+      "path": "capture/combined.har.gz",
+      "bytes": 9411394,
+      "sha256": "35a040c0f52193262b6dedea033117bde41859ac02866bf5d1fe6ea0f87509fa"
+    },
+    {
+      "path": "capture/open-un-org.warc.gz",
+      "bytes": 9289447,
+      "sha256": "2adc62b44131fceb8e0f50b51465771b04466e370b54685db57cb06186aed5e0"
+    },
+    {
+      "path": "site/open-un-org.wacz",
+      "bytes": 9306512,
+      "sha256": "40ac11ef098aadbe0013e00830def96591d1b1ea8f87ade4c00421fe7d2ccac2"
+    }
+  ],
+  "converters": {
+    "har2warc": "1.0.4",
+    "wacz": "0.6.0"
+  },
+  "viewer": {
+    "package": "replaywebpage",
+    "version": "2.5.4"
+  }
+}

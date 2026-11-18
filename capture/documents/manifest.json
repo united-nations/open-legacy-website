@@ -1,0 +1,35 @@
+[
+  {
+    "sourceUrl": "https://unsdg.un.org/download/453/684",
+    "finalUrl": "https://unsdg.un.org/download/453/684",
+    "status": 403,
+    "contentType": "text/html",
+    "file": "un-financial-data-standards.pdf.response",
+    "bytes": 1484,
+    "sha256": "2a49d8cab8b0a1b2a614b163b624e142ea585f382e783da2f4df5f045d589030",
+    "capturedAt": "2026-11-18T19:32:03.918920+00:00",
+    "isPdf": false
+  },
+  {
+    "sourceUrl": "https://unsdg.un.org/sites/default/files/2024-06/Funding%20compact_English.pdf",
+    "finalUrl": "https://unsdg.un.org/sites/default/files/2024-06/Funding%20compact_English.pdf",
+    "status": 403,
+    "contentType": "text/html",
+    "file": "funding-compact-english.pdf.response",
+    "bytes": 1484,
+    "sha256": "919833ff3c5a8bdde9a31c47fcf2620ea6d76cfc9d03efc8448a4dc3fb0099a9",
+    "capturedAt": "2026-11-18T19:32:04.026000+00:00",
+    "isPdf": false
+  },
+  {
+    "sourceUrl": "https://ecosoc.un.org/sites/default/files/2024-04/Final-Global-Level-Monitoring-and-Reporting-Framework-for-Funding-Compact.pdf",
+    "finalUrl": "https://ecosoc.un.org/sites/default/files/2024-04/Final-Global-Level-Monitoring-and-Reporting-Framework-for-Funding-Compact.pdf",
+    "status": 200,
+    "contentType": "application/pdf",
+    "file": "funding-compact-monitoring-framework.pdf",
+    "bytes": 279085,
+    "sha256": "0608ac0ae3c2e61a84c820cbb6083595e907625573eb79e782b5b7740f0826f5",
+    "capturedAt": "2026-11-18T19:32:04.457214+00:00",
+    "isPdf": true
+  }
+]

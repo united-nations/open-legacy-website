@@ -1,0 +1,7 @@
+# Preserve captured and third-party bytes exactly; their formatting is original.
+capture/original-pages/** -whitespace -text
+capture/documents/** -whitespace -text
+site/vendor/** -whitespace -text
+site/replay/ui.js -whitespace -text
+capture/*.har.gz -text
+site/*.wacz -text
