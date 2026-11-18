@@ -1,0 +1,48 @@
+name: Deploy archived website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'capture/build-manifest.json'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify preserved archive
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, zipfile
+          from pathlib import Path
+          archive = Path('site/open-un-org.wacz')
+          manifest = json.loads(Path('capture/build-manifest.json').read_text())
+          expected = next(item for item in manifest['artifacts'] if item['path'] == str(archive))
+          assert archive.stat().st_size == expected['bytes']
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == expected['sha256']
+          with zipfile.ZipFile(archive) as data:
+              assert data.testzip() is None
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -20,12 +20,7 @@ No Python dependencies are needed merely to serve the completed viewer.
 python3 scripts/serve.py
 ```
 
-Open **http://localhost:8777/**. The server binds to loopback by default. When
-running on codebox, forward the port through SSH and open the localhost URL:
-
-```sh
-ssh -L 8777:127.0.0.1:8777 codebox
-```
+Open **http://localhost:8777/** in your browser.
 
 Do not open `site/index.html` using `file://`: replay needs an HTTP origin and a
 service worker. Use the viewer's navigation bar to visit captured pages. The
@@ -33,6 +28,15 @@ archive download link provides the portable `open-un-org.wacz` file, which can
 also be opened in compatible Webrecorder replay applications.
 
 ## Deploy
+
+The public archive is published at
+**https://united-nations.github.io/open-legacy-website/** from
+[united-nations/open-legacy-website](https://github.com/united-nations/open-legacy-website).
+The `Deploy archived website` GitHub Actions workflow publishes the contents of
+`site/` after changes to the deployed files on `main`, or through a manual run.
+It verifies the WACZ checksum before deployment. Pages must use **GitHub Actions**
+as its publishing source. No rebuild or live-site recapture occurs during deployment.
+
 
 Publish the **contents of `site/`** to a static host, retaining its directory
 structure. Use an HTTPS address dedicated to the archive, ideally a separate
@@ -64,8 +68,8 @@ server {
 }
 ```
 
-nginx serves static-file byte ranges by default. Provision the hostname and TLS
-separately; this repository has not been deployed or connected to DNS.
+nginx serves static-file byte ranges by default. For a custom hostname, provision DNS and TLS separately. The default GitHub Pages
+address requires no custom DNS configuration.
 
 ## Capture again (before changing the original hosting)
 
